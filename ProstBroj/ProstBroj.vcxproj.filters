@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Kolokvijum2">
+      <UniqueIdentifier>{fff3cdc0-01f9-4170-8332-d7647b9a5d33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AprilPriprema">
+      <UniqueIdentifier>{8b252f8b-cb5e-449e-b056-f11094211103}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="main.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="..\AOR1_Testiranje\fibonacci.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="exponent.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="exponent_optimised.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="max_of_3.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="max_of_3_improved.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="max_of_3_best.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="factorial.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="sum_of_squares.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="GCD.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="reverse_digits.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="is_palindrome_num.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="array_sum.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="septembar_25.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="selection_sort.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="jun_2025.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="log.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="bubble_sort.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Kolokvijum2021_Zad_6.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="testiranje.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="selection_sort_function.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="memory_access_direct.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="memory_access_register_indirect.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="memory_access_base_register_indirect.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="matrix_row_reduce.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="transpose_matrix.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="procedure_simple.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Septembar_Zadatak_2.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Jun1_2025.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="April_2025.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Septembar_2024.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="string_instructions.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Kolokvijum_2020.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Junski_2025.asm">
+      <Filter>Kolokvijum2</Filter>
+    </MASM>
+    <MASM Include="Junski_2025_2.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="factorial_reccursion.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="April_2025_1.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="April_2025_2.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="Jun2_2024_1.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="Jun2_2024_2.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="Oktobar_2024_1.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="Septembar_2024_1.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+    <MASM Include="Septembar_2024_2.asm">
+      <Filter>AprilPriprema</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="sotrting.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="even_arr.c">
+      <Filter>Kolokvijum2</Filter>
+    </ClCompile>
+    <ClCompile Include="string_testing.c">
+      <Filter>Kolokvijum2</Filter>
+    </ClCompile>
+    <ClCompile Include="Oktobar_2024_2.c">
+      <Filter>AprilPriprema</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

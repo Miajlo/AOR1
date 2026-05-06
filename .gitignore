@@ -1,0 +1,99 @@
+# ========================
+# Visual Studio
+# ========================
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# MSBuild binary log
+*.binlog
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish
+**/publish/
+**/PublishProfiles/
+
+# Crash dumps
+*.dmp
+
+# ========================
+# Assembly (MASM / NASM / FASM / GAS)
+# ========================
+
+# Object files
+*.obj
+*.o
+
+# Listing files
+*.lst
+*.map
+
+# Executable output
+*.exe
+*.com
+*.elf
+*.out
+
+# Library / archive files
+*.lib
+*.a
+
+# Debug symbols
+*.pdb
+*.dbg
+
+# NASM-specific
+*.nasm.bak
+
+# MASM-specific
+*.asm.bak
+
+# Linker output
+*.ilk
+*.exp
+
+# ========================
+# General
+# ========================
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor backups
+*~
+*.bak
+*.swp
+*.tmp
